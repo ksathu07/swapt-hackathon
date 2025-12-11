@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SWAPT - Login</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Workforce Attendance &amp; Productivity Tracker</h1>
+    <h3>Login</h3>
+
+    <form method="post">
+      <label for="name">Enter your name</label>
+      <input type="text" id="name" name="name" placeholder="e.g. Sathursan" required>
+
+      <button type="submit">Continue</button>
+    </form>
+
+    <p style="margin-top:16px;font-size:14px;">
+      Tip: use one name for <b>employee</b> and one for <b>manager</b> as stored in the users table.
+    </p>
+  </div>
+</body>
+</html>

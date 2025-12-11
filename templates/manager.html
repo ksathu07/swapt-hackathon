@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SWAPT - Manager Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>Today&apos;s Attendance</h2>
+    <table border="1">
+      <tr>
+        <th>Name</th><th>Date</th><th>Punch In</th><th>Punch Out</th>
+      </tr>
+      {% for row in attendance_rows %}
+      <tr>
+        <td>{{ row.name }}</td>
+        <td>{{ row.date }}</td>
+        <td>{{ row.punch_in }}</td>
+        <td>{{ row.punch_out }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+
+    <h2 style="margin-top:24px;">Today&apos;s Tasks</h2>
+    <table border="1">
+      <tr>
+        <th>Name</th><th>Date</th><th>Task</th><th>Hours</th>
+      </tr>
+      {% for row in task_rows %}
+      <tr>
+        <td>{{ row.name }}</td>
+        <td>{{ row.date }}</td>
+        <td>{{ row.task_desc }}</td>
+        <td>{{ row.hours_spent }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+
+    <a href="/attendance">Back to Attendance</a> |
+    <a href="/">Logout</a>
+  </div>
+</body>
+</html>

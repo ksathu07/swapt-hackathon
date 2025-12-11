@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SWAPT - Attendance</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>Attendance Punch</h2>
+
+    <form method="post">
+      <button type="submit" name="action" value="in">Punch In</button>
+      <button type="submit" name="action" value="out">Punch Out</button>
+    </form>
+
+    <p style="margin-top:16px;">
+      After punching, submit today&apos;s tasks or (if you are manager) open the dashboard.
+    </p>
+
+    <a href="/tasks">Go to Task Submit</a> |
+    <a href="/manager">Manager Dashboard</a> |
+    <a href="/">Logout</a>
+  </div>
+</body>
+</html>
